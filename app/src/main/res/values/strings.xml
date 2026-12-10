@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ToDo List</string>
+
+    <string name="login_title">Connexion</string>
+    <string name="username">Nom d\'utilisateur</string>
+    <string name="password">Mot de passe</string>
+    <string name="login">Se connecter</string>
+    <string name="error_username">Saisissez votre nom</string>
+    <string name="error_password">4 caractères minimum</string>
+
+    <string name="task_hint">Nouvelle tâche…</string>
+    <string name="add">Ajouter</string>
+    <string name="error_task">La description est vide</string>
+    <string name="error_insert">Erreur lors de l\'ajout</string>
+    <string name="empty_list">Aucune tâche à afficher</string>
+
+    <string name="filter_all">Toutes</string>
+    <string name="filter_pending">En cours</string>
+    <string name="filter_done">Terminées</string>
+
+    <string name="delete">Supprimer</string>
+    <string name="cancel">Annuler</string>
+    <string name="delete_title">Supprimer la tâche ?</string>
+    <string name="delete_message">« %1$s » sera supprimée définitivement.</string>
+    <string name="task_deleted">Tâche supprimée</string>
+    <string name="logout">Déconnexion</string>
+</resources>
