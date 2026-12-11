@@ -44,6 +44,7 @@ public class ToDoActivity extends AppCompatActivity implements TodoAdapter.OnTas
 
         MaterialToolbar toolbar = findViewById(R.id.toolbar);
         setSupportActionBar(toolbar);
+        getSupportActionBar().setDisplayShowTitleEnabled(false);
 
         // SharedPreferences : nom de l'utilisateur dans la barre supérieure
         TextView textViewUser = findViewById(R.id.textViewUser);
